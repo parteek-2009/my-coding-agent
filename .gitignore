@@ -1,0 +1,6 @@
+.env
+tmp/
+.venv/
+venv/
+env/
+ENV/
